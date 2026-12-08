@@ -3,10 +3,10 @@
         "name": "Preset_01",
         "points": [
             {
-                "cx": -251.8000030517578,
+                "cx": 35.0,
                 "cy": 434.20001220703125,
-                "cz": -361.5,
-                "file": "./samples/sample1.pcd",
+                "cz": -351.1271057128906,
+                "file": "./samples/sample.pcd",
                 "floorRemovalDist": 6,
                 "surfaceLayer": 2.5,
                 "sx": 60,
@@ -15,10 +15,10 @@
                 "type": "Bolt"
             },
             {
-                "cx": 930,
-                "cy": 479.6000061035156,
-                "cz": -218,
-                "file": "./samples/sample1.pcd",
+                "cx": 105.0,
+                "cy": 434.20001220703125,
+                "cz": -352.3885192871094,
+                "file": "./samples/sample.pcd",
                 "floorRemovalDist": 5,
                 "surfaceLayer": 1.100000023841858,
                 "sx": 70,
@@ -27,10 +27,10 @@
                 "type": "Bolt"
             },
             {
-                "cx": -280.8999938964844,
-                "cy": 512.5,
-                "cz": 185.3000030517578,
-                "file": "./samples/sample2.pcd",
+                "cx": 175.0,
+                "cy": 434.20001220703125,
+                "cz": -350.4018096923828,
+                "file": "./samples/sample.pcd",
                 "floorRemovalDist": 5,
                 "surfaceLayer": 1.100000023841858,
                 "sx": 40,
@@ -39,10 +39,10 @@
                 "type": "Bolt"
             },
             {
-                "cx": -206.60000610351562,
-                "cy": 446.20001220703125,
-                "cz": 96.5999984741211,
-                "file": "./samples/sample2.pcd",
+                "cx": 245.0,
+                "cy": 434.20001220703125,
+                "cz": -357.2966079711914,
+                "file": "./samples/sample.pcd",
                 "floorRemovalDist": 5,
                 "surfaceLayer": 1.100000023841858,
                 "sx": 40,
@@ -51,10 +51,10 @@
                 "type": "Bolt"
             },
             {
-                "cx": 70.80000305175781,
-                "cy": 207.1999969482422,
-                "cz": 140.5,
-                "file": "./samples/sample2.pcd",
+                "cx": 315.0,
+                "cy": 434.20001220703125,
+                "cz": -346.70896911621094,
+                "file": "./samples/sample.pcd",
                 "floorRemovalDist": 5,
                 "surfaceLayer": 1.100000023841858,
                 "sx": 40,
@@ -63,10 +63,10 @@
                 "type": "Bolt"
             },
             {
-                "cx": 230.89999389648438,
-                "cy": 272.5,
-                "cz": 199.5,
-                "file": "./samples/sample2.pcd",
+                "cx": 385.0,
+                "cy": 434.20001220703125,
+                "cz": -359.33314514160156,
+                "file": "./samples/sample.pcd",
                 "floorRemovalDist": 1,
                 "surfaceLayer": 1,
                 "sx": 30,
@@ -75,10 +75,10 @@
                 "type": "Bolt"
             },
             {
-                "cx": 97.80000305175781,
-                "cy": 214.3000030517578,
-                "cz": 126.5999984741211,
-                "file": "./samples/sample2.pcd",
+                "cx": 455.0,
+                "cy": 434.20001220703125,
+                "cz": -361.13928985595703,
+                "file": "./samples/sample.pcd",
                 "planeFitTolerance": 0.699999988079071,
                 "sx": 30,
                 "sy": 30,
@@ -86,10 +86,10 @@
                 "type": "Hole"
             },
             {
-                "cx": 143.1999969482422,
-                "cy": 412.79998779296875,
-                "cz": 157.5,
-                "file": "./samples/sample2.pcd",
+                "cx": 525.0,
+                "cy": 434.20001220703125,
+                "cz": -362.002685546875,
+                "file": "./samples/sample.pcd",
                 "planeFitTolerance": 0.699999988079071,
                 "sx": 40,
                 "sy": 40,
@@ -97,10 +97,10 @@
                 "type": "Hole"
             },
             {
-                "cx": 40.900001525878906,
-                "cy": 315.6000061035156,
-                "cz": 158.60000610351562,
-                "file": "./samples/sample2.pcd",
+                "cx": 595.0,
+                "cy": 434.20001220703125,
+                "cz": -361.84832763671875,
+                "file": "./samples/sample.pcd",
                 "planeFitTolerance": 0.699999988079071,
                 "sx": 40,
                 "sy": 40,
@@ -108,10 +108,10 @@
                 "type": "Hole"
             },
             {
-                "cx": -219.1999969482422,
-                "cy": 384.5,
-                "cz": 93.4000015258789,
-                "file": "./samples/sample2.pcd",
+                "cx": 665.0,
+                "cy": 434.20001220703125,
+                "cz": -362.8542175292969,
+                "file": "./samples/sample.pcd",
                 "planeFitTolerance": 0.699999988079071,
                 "sx": 55,
                 "sy": 55,
@@ -122,12 +122,10 @@
     },
     {
         "name": "Preset_02",
-        "points": [
-        ]
+        "points": []
     },
     {
         "name": "Preset_03",
-        "points": [
-        ]
+        "points": []
     }
 ]
